@@ -30,7 +30,7 @@
     .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}.contact-card{background:#fff;padding:28px;border:1px solid var(--line)}.contact-line{padding:14px 0;border-bottom:1px solid var(--line)}.contact-line:last-child{border:0}.contact-line small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-weight:800;font-size:.7rem}.contact-line a{font-weight:800;text-decoration:none;font-size:1.08rem}.contact-line a:hover{color:var(--red)}
     form{display:grid;gap:12px}label{font-weight:700;font-size:.9rem}input,textarea,select{width:100%;padding:13px;border:1px solid #d6d3cc;border-radius:3px;font:inherit;background:#fff}textarea{min-height:120px;resize:vertical}button{border:0;cursor:pointer;font:inherit}
     footer{background:#101010;color:#bbb;padding:26px 0;font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer strong{color:#fff}
-    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:30px}.gallery a{display:block;overflow:hidden;border:1px solid var(--line);background:#fff}.gallery img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .25s}.gallery a:hover img{transform:scale(1.04)}@media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.gallery img{height:150px}}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:30px}.gallery a{display:block;overflow:hidden;border:1px solid var(--line);background:#fff}.gallery img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .25s}.gallery a:hover img{transform:scale(1.04)}.gallery video{width:100%;height:220px;object-fit:cover;display:block;background:#000}@media(max-width:760px){.gallery video{height:150px}}@media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.gallery img{height:150px}}
     @media(max-width:760px){.links{gap:12px}.links a:not(.btn){display:none}.hero{padding:70px 0}.services{grid-template-columns:1fr}.feature-grid,.contact-grid{grid-template-columns:1fr}section{padding:58px 0}.top .wrap{justify-content:center;text-align:center}}
   </style>
   <script type="application/ld+json">
@@ -96,6 +96,7 @@
       <h2>Recent painting &amp; renovation work</h2>
       <p class="intro">Real photos from Shields Painting jobs — residential and commercial painting, drywall, decks, concrete and renovations across Durham Region. Tap any photo to see it full size.</p>
       <div class="gallery">
+        <video src="images/spray-painting-blue-wall.mp4" poster="images/spray-painting-poster.jpg" controls preload="metadata" playsinline aria-label="Shields Painting spray painting a blue wall"></video>
         <a href="images/kitchen-cabinets-before-1.jpg"><img src="images/kitchen-cabinets-before-1.jpg" alt="Kitchen Cabinets Before 1 by Shields Painting" loading="lazy"></a>
         <a href="images/kitchen-cabinets-1.jpg"><img src="images/kitchen-cabinets-1.jpg" alt="Kitchen Cabinets 1 by Shields Painting" loading="lazy"></a>
         <a href="images/hotel-exterior-finished.jpg"><img src="images/hotel-exterior-finished.jpg" alt="Hotel Exterior Finished by Shields Painting" loading="lazy"></a>
